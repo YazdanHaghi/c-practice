@@ -1,0 +1,8 @@
+case,bytes_hex,decode_result,sensor_id,temperature
+documented_sample,07 19,ok,7,25
+second_sample,0C 1E,ok,12,30
+min_id_max_temperature,00 FF,ok,0,255
+max_id_min_temperature,FF 00,ok,255,0
+truncated,07,too_short,,
+empty,,too_short,,
+trailing_byte,07 19 AA,ok,7,25
